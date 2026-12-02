@@ -4,10 +4,10 @@
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
-    "build": "ng build --base-href=https://aleixferre.github.io/divisible-numbers/",
+    "build": "ng build --base-href=/divisible-numbers/",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "deploy": "ng deploy --base-href=https://aleixferre.github.io/divisible-numbers/"
+    "deploy": "ng deploy --base-href=/divisible-numbers/"
   },
   "private": true,
   "dependencies": {
